@@ -1,0 +1,19 @@
+/* Tailwind directives - installed for future development use only */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Existing styles from the original project */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    height: 50vh;
+}
+
+.btn-section {
+    margin-top: 20px;
+}
